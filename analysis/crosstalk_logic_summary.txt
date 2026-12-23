@@ -1,0 +1,6 @@
+module=logic
+n_colonies=5
+on_pathway mean=1.793072e-01 median=2.128560e-02
+off_pathway mean=1.705639e-01 median=4.340687e-02
+rho_mean=0.951239
+rho_median=2.039260

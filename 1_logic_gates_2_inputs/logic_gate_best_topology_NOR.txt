@@ -1,0 +1,4 @@
+BEST NETWORK TOPOLOGIES
+======================================================================
+
+NOR: Hidden Layer Topology: ['HP', 'LP'], Output Layer Topology: HP

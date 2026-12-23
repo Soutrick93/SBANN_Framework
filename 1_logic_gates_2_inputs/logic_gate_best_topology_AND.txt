@@ -1,0 +1,4 @@
+BEST NETWORK TOPOLOGIES
+======================================================================
+
+AND: Hidden Layer Topology: ['LP', 'LP'], Output Layer Topology: LP

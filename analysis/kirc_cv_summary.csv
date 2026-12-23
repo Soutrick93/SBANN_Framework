@@ -1,0 +1,16 @@
+method,metric,mean,std
+SBANN,AUROC,0.9996,0.0005
+SBANN,Sensitivity,0.9908,0.0116
+SBANN,Specificity,0.9867,0.0267
+SBANN,BalancedAcc,0.9887,0.0123
+SBANN,F1,0.9944,0.0054
+Logistic,AUROC,0.9995,0.0006
+Logistic,Sensitivity,0.9945,0.0073
+Logistic,Specificity,0.9867,0.0267
+Logistic,BalancedAcc,0.9906,0.0124
+Logistic,F1,0.9963,0.0035
+Random,AUROC,0.9962,0.0054
+Random,Sensitivity,0.9981,0.0037
+Random,Specificity,0.2000,0.4000
+Random,BalancedAcc,0.5991,0.1981
+Random,F1,0.9498,0.0229

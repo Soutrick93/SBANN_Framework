@@ -1,0 +1,4 @@
+BEST NETWORK TOPOLOGIES
+======================================================================
+
+NAND: Hidden Layer Topology: ['LP', 'LP'], Output Layer Topology: HP
